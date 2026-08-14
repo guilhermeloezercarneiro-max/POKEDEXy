@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex - Guia Pokémon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header class="header">
+        <div class="logo-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg" alt="Logo Pokémon" class="logo">
+            <h1>Pokédex Virtual</h1>
+        </div>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#pokedex">Pokédex</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section id="inicio" class="section hero">
+            <h2>Bem-vindo ao Treinador Hub!</h2>
+            <p>Explore as estatísticas, tipos e curiosidades dos Pokémon mais icônicos da região de Kanto.</p>
+        </section>
+
+
+        <section id="pokedex" class="section">
+            <h2>Galeria Pokémon</h2>
+            
+
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Buscar Pokémon por nome ou tipo...">
+            </div>
+
+            <div class="cards-grid" id="pokemonGrid">
+                
+
+                <article class="card" data-name="charizard" data-type="fogo voador">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png" alt="Charizard">
+                    <h3>Charizard #006</h3>
+                    <span class="tag fogo">Fogo</span>
+                    <span class="tag voador">Voador</span>
+                    <p>Sopra chamas quentes o suficiente para derreter rochas. Conhecido por causar incêndios florestais não intencionais.</p>
+                </article>
+
+
+                <article class="card" data-name="pikachu" data-type="eletrico">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pikachu">
+                    <h3>Pikachu #025</h3>
+                    <span class="tag eletrico">Elétrico</span>
+                    <p>Armazena eletricidade em suas bochechas. Quando fica irritado, descarrega a energia acumulada de uma vez.</p>
+                </article>
+
+
+                <article class="card" data-name="gengar" data-type="fantasma veneno">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" alt="Gengar">
+                    <h3>Gengar #094</h3>
+                    <span class="tag fantasma">Fantasma</span>
+                    <span class="tag veneno">Veneno</span>
+                    <p>Para roubar a vida de sua presa, ele se esconde nas sombras da vítima e espera silenciosamente pela oportunidade.</p>
+                </article>
+
+
+                <article class="card" data-name="mewtwo" data-type="psiquico">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png" alt="Mewtwo">
+                    <h3>Mewtwo #150</h3>
+                    <span class="tag psiquico">Psíquico</span>
+                    <p>Um Pokémon criado por manipulação genética. Seus poderes psíquicos extraordinários foram desenvolvidos para a batalha.</p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section id="curiosidades" class="section">
+            <h2>Curiosidades Pokémon</h2>
+            <div class="info-box">
+                <ul>
+                    <li>⚡ <strong>Pikachu</strong> nem sempre foi o mascote principal da franquia; originalmente, o Clefairy seria o representante oficial.</li>
+                    <li>🔥 A chama na cauda do <strong>Charmander</strong> indica sua saúde e estado emocional.</li>
+                    <li>🌀 A espiral na barriga do <strong>Poliwag</strong> é inspirada nos intestinos visíveis dos girinos na vida real.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <p>&copy; 2026 - Projeto Pokédex | Trabalho de Front-End</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
